@@ -1,3 +1,7 @@
+## Security
+
+`Start report` and `Get report` endpoints protected by Basic auth.
+
 ## Methods
 
 ### Events

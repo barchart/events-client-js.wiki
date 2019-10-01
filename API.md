@@ -1,6 +1,6 @@
 ## Security
 
-[Start report](#start-report) and [Get report](#get-report) endpoints protected by [Basic auth]#(https://en.wikipedia.org/wiki/Basic_access_authentication).
+[Start report](#start-report) and [Get report](#get-report) endpoints protected by [Basic auth](https://en.wikipedia.org/wiki/Basic_access_authentication).
 
 ## Methods
 

@@ -42,4 +42,4 @@ Respose structure:
 | `source`     | The identifier of the started job                                   | `JOB-ed54e2d1-d7bc-4431-9f9e-896d2d709a3e`    |
 | `status`      | The status of the job                                           | `RUNNING`        |
 | `timing.start`        | The timestamp of starting report        | `1568381885951`       |
-| `filter`        | The filter object that has been sent from client        | `{ filter: { customer: 'TGAM', product: 'PORTFOLIO' }  }`       |
+| `filter`        | The filter object that has been sent from client        | `{ customer: 'TGAM', product: 'PORTFOLIO' }`       |

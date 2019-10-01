@@ -34,3 +34,12 @@ Receives an object with filters provided `{ filter: { customer: 'TGAM', product:
 | `product`      | The name of the product                                           | yes        |
 | `start`        | The timestamp from which events will be included in report        | no       |
 | `end`    | The timestamp until which events will be included in report             | no        |
+
+Respose structure:
+
+| Field          | Description                                                       | Example   |
+| -------------- | ----------------------------------------------------------------- | ---------- |
+| `source`     | The identifier of the started job                                   | `JOB-ed54e2d1-d7bc-4431-9f9e-896d2d709a3e`    |
+| `status`      | The status of the job                                           | `RUNNING`        |
+| `timing.start`        | The timestamp of starting report        | `1568381885951`       |
+| `filter`        | The filter object that has been sent from client        | `{ filter: { customer: 'TGAM', product: 'PORTFOLIO' }  }`       |

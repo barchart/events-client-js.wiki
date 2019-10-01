@@ -1,6 +1,6 @@
 ## Security
 
-`Start report` and `Get report` endpoints protected by Basic auth.
+[Start report](#start-report) and [Get report](#get-report) endpoints protected by Basic auth.
 
 ## Methods
 

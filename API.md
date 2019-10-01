@@ -14,6 +14,6 @@ Receives an object with array of events `{ 'events': [ {...}, {...}, ... ]}`. St
 | `product`      | The name of the product                                           | yes        |
 | `type`         | The type of event                                                 | yes        |
 | `timestamp`    | The timestamp of event when it was created                        | yes        |
-| `context`      | The array of additional identifiers (amount depends on event)     | yes        |=
+| `context`      | The array of additional identifiers (amount depends on event)     | yes        |
 
 ### Reports

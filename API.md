@@ -2,11 +2,11 @@
 
 ### Events
 
-#### Saving events
+#### Save events
 
 `POST /events`
 
-Receives an object with array of events `{ 'events': [ {...}, {...}, ... ]}`. Structure of each event: 
+Receives an object with array of events `{ 'events': [ {...}, {...}, ... ]}`. Structure of each event (all fields required): 
 
 | Field          | Description                                                       | Example   |
 | -------------- | ----------------------------------------------------------------- | ---------- |
@@ -16,4 +16,21 @@ Receives an object with array of events `{ 'events': [ {...}, {...}, ... ]}`. St
 | `timestamp`    | The timestamp of event when it was created                        | `1568381885951`        |
 | `context`      | The array of additional identifiers (amount depends on event)     | `["ba4fa20a-33a1-46fb-9a1b-fc3103e4a63f"]`        |
 
+Response: array of saved events with the same strcuture.
+
 ### Reports
+
+#### Start report
+
+`POST /reports`
+
+Starts report processing for given filters.
+
+Receives an object with filters provided `{ filter: { customer: 'TGAM', product: 'PORTFOLIO' }  }`. Possible filters: 
+
+| Field          | Description                                                       | Required   |
+| -------------- | ----------------------------------------------------------------- | ---------- |
+| `customer`     | The name of the customer                                          | yes    |
+| `product`      | The name of the product                                           | yes        |
+| `start`        | The timestamp from which events will be included in report        | no       |
+| `end`    | The timestamp until which events will be included in report             | no        |

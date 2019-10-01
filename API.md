@@ -1,1 +1,9 @@
-Welcome to the events-client-js wiki!
+## Methods
+
+### Events
+
+### Saving events
+
+`POST /events`
+
+### Reports

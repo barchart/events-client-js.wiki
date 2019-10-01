@@ -48,4 +48,28 @@ Respose structure:
 
 `GET /reports/{source}/availability`
 
+Returns the status of report.
+
+Input:
+
+| Field          | Description                                                       | Required   |
+| -------------- | ----------------------------------------------------------------- | ---------- |
+| `source`     | The identifier of the started job                                          | yes    |
+
+#### Get report
+
+`GET /reports/{source}`
+
+Input:
+
+| Field          | Description                                                       | Required   |
+| -------------- | ----------------------------------------------------------------- | ---------- |
+| `source`     | The identifier of the started job                                          | yes    |
+
+Depending on 'Accept' header there are 2 possible responses:
+
+| 'Accept' header          | Status                                                       | Data   |
+| -------------- | ----------------------------------------------------------------- | ---------- |
+| `application/json`     | 200 - OK                                          | `{ link: URL }`    |
+| **Not** `application/json` | 302 - Redirect | - |
 

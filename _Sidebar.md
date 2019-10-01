@@ -6,6 +6,6 @@
 
 * [EventBatcher]()
 
-**CURL
+**cURL**
 
 * [Examples]()

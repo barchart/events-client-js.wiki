@@ -2,7 +2,7 @@
 
 ### Events
 
-#### Save events
+#### Create events
 
 `POST /events`
 

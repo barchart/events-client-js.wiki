@@ -1,6 +1,9 @@
 **API**
 
-* [Enpoint]()
+* [createEvents]()
+* [startReport]()
+* [getReportAvailability]()
+* [getReport]()
 
 **Client Library**
 

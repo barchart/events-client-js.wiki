@@ -43,3 +43,9 @@ Respose structure:
 | `status`      | The status of the job                                           | `RUNNING`        |
 | `timing.start`        | The timestamp of starting report        | `1568381885951`       |
 | `filter`        | The filter object that has been sent from client        | `{ customer: 'TGAM', product: 'PORTFOLIO' }`       |
+
+#### Get report availability
+
+`GET /reports/{source}/availability`
+
+

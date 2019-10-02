@@ -1,5 +1,5 @@
-* [API]()
+* [API](https://github.com/barchart/events-client-js/wiki/API)
 
-* [Client library]()
+* [Client library](https://github.com/barchart/events-client-js/wiki/Client-library)
 
-* [cURL examples]()
+* [cURL examples](https://github.com/barchart/events-client-js/wiki/cURL)

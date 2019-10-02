@@ -7,7 +7,7 @@
 
 **Client Library**
 
-* [EventBatcher]()
+* [Client lib]()
 
 **cURL**
 

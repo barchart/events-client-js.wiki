@@ -7,7 +7,7 @@
 
 **Client Library**
 
-* [Client lib]()
+* [Client lib](https://github.com/barchart/events-client-js/wiki/Client-library)
 
 **cURL**
 

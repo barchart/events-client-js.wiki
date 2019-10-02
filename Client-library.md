@@ -2,7 +2,7 @@
 
 1. Initialize report gateway
 
-`const gateway = await ReportGateway.forProduction({ username: '', password: '' })`
+  `const gateway = await ReportGateway.forProduction({ username: '', password: '' })`
 
 2. Example queries:
 
